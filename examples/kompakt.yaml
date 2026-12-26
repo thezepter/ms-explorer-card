@@ -1,0 +1,12 @@
+type: custom:ms-explorer-card
+design: flow
+variant: compact
+outdoor:
+  watts: sensor.klima_strom
+  power: sensor.klima_waerme
+  cop: sensor.klima_cop
+rooms:
+  - name: Kino
+    climate: climate.klima_raum_1
+    motif: cinema
+    power: sensor.raum_1_waerme

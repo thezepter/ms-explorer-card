@@ -1,0 +1,41 @@
+type: custom:ms-explorer-card
+design: rooms
+variant: detail
+entity: weather.forecast_home
+animation: true
+outdoor:
+  model: SCM45ZS-W
+  status: sensor.multisplit_status
+  ambient: sensor.multisplit_aussen
+  watts: sensor.multisplit_strom
+  power: sensor.multisplit_waerme
+  cool_power: sensor.multisplit_kaelte
+  cop: sensor.multisplit_cop
+rooms:
+  - name: Büro
+    motif: office
+    climate: climate.klima_raum_1
+    model: SRK20ZSX-WF
+    status: sensor.raum_1_betrieb
+    temperature: sensor.raum_1_temperatur
+    inlet: sensor.raum_1_ansaug
+    outlet: sensor.raum_1_auswurf
+    delta: sensor.raum_1_differenz
+    power: sensor.raum_1_waerme
+    cool_power: sensor.raum_1_kaelte
+    flow: sensor.raum_1_luftmenge
+  - name: Wohnküche
+    motif: kitchen
+    climate: climate.klima_raum_2
+    model: SRK25ZSX-WF
+    status: sensor.raum_2_betrieb
+    temperature: climate.thermostat_raum_2
+    inlet: sensor.raum_2_ansaug
+    outlet: sensor.raum_2_auswurf
+    delta: sensor.raum_2_differenz
+    power: sensor.raum_2_waerme
+    cool_power: sensor.raum_2_kaelte
+    flow: sensor.raum_2_luftmenge
+grid_options:
+  columns: 12
+  rows: auto

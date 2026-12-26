@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multisplit EG · Wärmefluss und Raumansicht</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main id="ms-demo">
+<svg aria-hidden="true" class="lib" width="0" height="0"></svg>
+<header>
+ <div><div class="over">MITSUBISHI HEAVY INDUSTRIES</div><h1>Multisplit <span>EG</span></h1></div>
+ <div class="hint"><b>Interaktive Vorschau</b> · Beispieldaten<br>Gerät antippen für die Detailansicht</div>
+</header>
+<div class="options">
+ <label>Design<select id="design"><option value="1">03 · Raumansicht</option><option value="0">01 · Wärmefluss</option></select></label>
+ <label id="wxField">Wetter simulieren<select id="weather"></select></label>
+ <label>Innengeräte<select id="units"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label>
+</div>
+<div class="bar">
+ <nav id="modes" aria-label="Betriebszustand"></nav>
+ <div class="tools">
+  <button type="button" id="pause" aria-label="Animationen pausieren"></button>
+ </div>
+</div>
+<div id="pictures"><span class="over">RAUMBILDER</span><div id="assigned"></div></div>
+<dialog id="pick"><div class="dialogbar"><span id="chooseLabel"></span><button aria-label="Schließen" id="cancelPick">×</button></div><label id="rename">Raumname<input id="nameField" type="text" maxlength="13" autocomplete="off"></label><div class="picturesGrid" id="choices"></div>
+<div class="file"><label for="file">Eigenes Bild von diesem Gerät</label><input id="file" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/avif"><div id="fileError" role="alert"></div></div></dialog>
+<div id="list"></div>
+<footer>Die Vorschau verwendet Beispieldaten. Eigene Fotos bleiben in diesem Browserfenster.</footer>
+<dialog id="zoom"><div class="dialogbar"><span id="detailTitle"></span><button type="button" id="close" aria-label="Schließen">×</button></div><div id="detail"></div><div class="dialogbar bottom"><button id="switch">Ausschalten</button><button type="button" id="cut">Schnittbild</button></div></dialog>
+</main>
+<script>/*CODE*/</script>
+</body></html>

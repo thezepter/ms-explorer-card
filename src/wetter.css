@@ -1,0 +1,12 @@
+#ms-demo .msSummer{transition:opacity 1.15s ease}
+#ms-demo .msCloud{animation:ms-cloud 11s ease-in-out infinite alternate}
+#ms-demo .msShine{animation:ms-shine 4s ease-in-out infinite alternate}
+#ms-demo .msFall{animation:ms-fall 1s linear infinite}
+#ms-demo .msFlash{animation:ms-flash 8s linear infinite}
+#ms-demo .msGust{animation:ms-gust 2s linear infinite;stroke-dasharray:36 84 7 110}
+@keyframes ms-cloud{from{transform:translateX(calc(-1 * var(--dx)))}to{transform:translateX(var(--dx))}}
+@keyframes ms-fall{to{transform:translate(var(--dx),266px)}}
+@keyframes ms-flash{0%,11%,17%,100%{opacity:0}12%{opacity:.94}14%{opacity:.45}}
+@keyframes ms-gust{to{stroke-dashoffset:-237}}
+@keyframes ms-shine{from{opacity:.64}to{opacity:1}}
+#ms-demo.paused *{animation-play-state:paused!important;transition:none!important}
